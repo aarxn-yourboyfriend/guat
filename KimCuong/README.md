@@ -6,4 +6,4 @@
 - `4_Anh_render/` — ảnh render, so sánh texture
 - `5_Script/` — script dựng model (`KimCuong_blender.py`), cache mê cung `rd_cache.npy`
 
-File lớn (project Bambu `.3mf`, scene `.blend`, STL đế/trục/khoanh test) nằm ở mục **Releases** của repo, tải về rồi bỏ vào đúng thư mục.
+Project Bambu `.3mf` và scene `.blend` quá 100 MB nên được cắt thành các file `.part0`, `.part1`. Tải repo về rồi **bấm đúp `GHEP_FILE.command`** để ghép lại (hoặc chạy `cat KimCuong_than.3mf.part* > KimCuong_than.3mf`).
