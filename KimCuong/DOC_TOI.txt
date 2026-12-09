@@ -1,0 +1,24 @@
+ĐÈN KIM CƯƠNG — guat.studio (28/11/2026)   —   thư mục: ~/@guat/KimCuong
+
+1_Bambu/      KimCuong_than.3mf  → mở bằng Bambu Studio (File > Open Project)
+              Plate 1: thân (nếp gấp nhọn, seam vẽ dọc thân, scarf seam)
+              Plate 2: 2 đế mê cung + trục (infill 100%)
+              Mở xong bấm Slice lại để xem thời gian (~7h14m thân).
+
+2_Blender/    KimCuong_scene.blend → mở bằng Blender
+              Scene "Scene"     : 1 đèn + ánh sáng chụp sản phẩm
+              Scene "KC_Studio" : 7 đèn, 5 màu, góc isometric (render 3K)
+              Text editor có sẵn các script bên dưới.
+
+3_STL/        KimCuong_than.stl          thân hiện tại (nếp gấp nhọn)
+              KimCuong_than_nhon.stl     bản sao của thân nếp nhọn
+              KimCuong_than_gan_tron.stl thân cũ (120 gân tròn)
+              KimCuong_de_x2.stl         đế mê cung (in 2 cái)
+              KimCuong_truc.stl          trục lõi đèn
+
+4_Anh_render/ ảnh render (xanh lá, góc 40°, 2K, cận cảnh texture, studio)
+
+5_Script/     KimCuong_blender.py        dựng toàn bộ mô hình (chạy trong Blender)
+              KimCuong_render_setup.py   ánh sáng + màu chụp 1 đèn (đổi CW = 'green'/'red'/'lilac'/'blue')
+              KimCuong_shots.py          chụp thêm góc 40° và thẳng, khổ 2160
+              KimCuong_studio.py         cảnh studio nhiều đèn (TEST = True để thử nhanh)
